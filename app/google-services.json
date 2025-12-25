@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "139807929938",
+    "firebase_url": "https://products-4a311-default-rtdb.europe-west1.firebasedatabase.app",
+    "project_id": "products-4a311",
+    "storage_bucket": "products-4a311.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:139807929938:android:e0387542a17441f17f118b",
+        "android_client_info": {
+          "package_name": "com.example.davaleba3"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAkQpFTioDm_pdBTaIaZ_JAFBcUmDwqGfo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
